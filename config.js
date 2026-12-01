@@ -54,7 +54,7 @@ const CONFIG = {
         akad: {
             time: "09:00 - 11:00 WIB",
             venue: "Basecamp Konsep Depok",
-            address: "Pedurenan depok Jln Nayan RT 06 RW 01 Cisalak Pasar, Kec. Cimanggis, Kota Depok, Jawa Barat 16452",
+            address: "Blok A No. 68, Jln Nayan RT 006 RW 01, Kel. Cisalak Pasar, Kec. Cimanggis, Kota Depok, Jawa Barat 16452",
             mapsUrl: "https://maps.app.goo.gl/CMCuqAuoe93w5BvXA?g_st=aw",
         },
 
@@ -62,7 +62,7 @@ const CONFIG = {
         resepsi: {
             time: "11:00 WIB - Selesai",
             venue: "Basecamp Konsep Depok",
-            address: "Pedurenan depok Jln Nayan RT 06 RW 01 Cisalak Pasar, Kec. Cimanggis, Kota Depok, Jawa Barat 16452",
+            address: "Blok A No. 68, Jln Nayan RT 006 RW 01, Kel. Cisalak Pasar, Kec. Cimanggis, Kota Depok, Jawa Barat 16452",
             mapsUrl: "https://maps.app.goo.gl/CMCuqAuoe93w5BvXA?g_st=aw",
         },
     },
@@ -87,8 +87,8 @@ const CONFIG = {
 
         // Alamat Pengiriman Hadiah
         address: {
-            full: "Basecamp Konsep Depok\nPedurenan depok Jln Nayan RT 06 RW 01\nCisalak Pasar, Kec. Cimanggis\nKota Depok, Jawa Barat 16452",
-            short: "Basecamp Konsep Depok, Pedurenan depok Jln Nayan RT 06 RW 01 Cisalak Pasar, Kec. Cimanggis, Kota Depok, Jawa Barat 16452",
+            full: "Basecamp Konsep Depok\nBlok A No. 68, Jln Nayan RT 006 RW 01\nKel. Cisalak Pasar, Kec. Cimanggis\nKota Depok, Jawa Barat 16452",
+            short: "Basecamp Konsep Depok, Blok A No. 68, Jln Nayan RT 006 RW 01, Kel. Cisalak Pasar, Kec. Cimanggis, Kota Depok, Jawa Barat 16452",
             mapsUrl: "https://maps.app.goo.gl/CMCuqAuoe93w5BvXA?g_st=aw",
         },
     },
